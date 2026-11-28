@@ -19,7 +19,7 @@ Analysis of endpoint communication statistics in `WebCase.pcap` (`Statistics →
 ![Conversations Analysis](images/01_conversations.jpg)<br>
 *Figure 1: IPv4 conversation statistics highlighting abnormal traffic volume from `111.224.250.131`.*
 
-Isolating traffic between the external host and the web server confirmed automated, high-frequency HTTP GET requests attempting injection payloads:
+Filtered traffic between the external host and the web server confirmed automated HTTP GET requests attempting injection payloads:
 ```wireshark
 ip.addr == 111.224.250.131 && ip.addr == 73.124.22.98
 ```
