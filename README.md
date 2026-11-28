@@ -4,7 +4,7 @@
 
 **Affected Organization:** BookWorld (E-Commerce Bookstore)  
 **Target Infrastructure:** `73.124.22.98` (`bookworldstore.com`)  
-**Evidence Source:** `WebCase.pcap` (Perimeter Network Packet Capture)  
+**Evidence Source:** `WebCase.pcap`   
 
 ### Incident Background
 Late in the evening, BookWorld's Security Operations Center (SOC) detected an anomalous spike in database query volume and web server CPU utilization. Preliminary triage indicated potential unauthorized database activity and suspicious inbound HTTP traffic, prompting an immediate packet-level forensic investigation to determine the root cause, scope of data exposure, and extent of system compromise.
