@@ -7,8 +7,7 @@
 **Evidence Source:** `WebCase.pcap`   
 
 ### Incident Background
-Late in the evening, BookWorld's Security Operations Center (SOC) detected an anomalous spike in database query volume and web server CPU utilization. Preliminary triage indicated potential unauthorized database activity and suspicious inbound HTTP traffic, prompting an immediate packet-level forensic investigation to determine the root cause, scope of data exposure, and extent of system compromise.
-
+Late one evening, BookWorld’s Security Operations Center (SOC) noticed a sudden spike in database queries and high CPU usage on the web server. Initial checks pointed to suspicious HTTP traffic and possible unauthorized access to the database. I investigated the network capture (`WebCase.pcap`) to find out how the attack happened, what data was exposed, and whether the server was compromised.
 ---
 
 ## 🕵️‍♂️ Forensic Analysis & Attack Reconstruction
