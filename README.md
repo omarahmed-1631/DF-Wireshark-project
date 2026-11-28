@@ -91,7 +91,8 @@ URL-decoding the request URI recovered the exact enumeration payload:
 ---
 
 #### 6. Exfiltration of Customer Records (`bookworld_db.customers`)
-Filtering HTTP traffic (`http contains "bookworld_db"')  referencing  `bookworld_db`  and  reconstructing  `tcp.stream eq 162`  confirmed that the threat actor queried and exfiltrated the **`customers`** table (`bookworld_db.customers`), compromising sensitive customer PII including full names, email addresses, physical addresses, and phone numbers:
+Filtering HTTP traffic (`http contains "bookworld_db"`) referencing `bookworld_db` and reconstructing `tcp.stream eq 162` confirmed that the threat actor queried and exfiltrated the **`customers`** table (`bookworld_db.customers`), compromising sensitive customer PII including full names, email addresses, physical addresses, and phone numbers:
+
 
 ![Customers Table Exfiltration](images/10_customers_table_dump.png)<br>
 *Figure 10: TCP Stream 162 evidencing full exfiltration of the `bookworld_db.customers` table.*
